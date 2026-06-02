@@ -1,0 +1,101 @@
+customer_id,full_name,email,city,segment,registration_date
+1,Tatiana Cortes,jesusasantiago@example.net,Lima,PREMIUM,2021-08-06
+2,Anselmo Puente Pelayo,pepeaparicio@example.org,Chiclayo,PREMIUM,2021-07-29
+3,Candelaria Criado Barceló,carneroaurelio@example.com,Lima,PREMIUM,2023-10-02
+4,Fabián Cid Montesinos,llabresgabriel@example.com,Piura,BUSINESS,2024-08-20
+5,Patricia Lerma Torres,pia43@example.net,Chiclayo,BUSINESS,2024-04-11
+6,Paca Aliaga-Pedraza,rubenmarcos@example.org,Piura,RETAIL,2025-08-16
+7,Flor Segovia Cobos,matecandida@example.net,Trujillo,PREMIUM,2023-05-31
+8,Nicolasa Cerro Macías,canizaressandra@example.com,Trujillo,PREMIUM,2024-12-10
+9,Zacarías Valero,eusebiaamador@example.com,Arequipa,PREMIUM,2024-10-14
+10,Hilario Prat,felipamiralles@example.com,Trujillo,BUSINESS,2023-06-13
+11,Eligio Sanmartín Quiroga,nuriagallego@example.com,Arequipa,RETAIL,2024-01-20
+12,Jennifer Correa Simó,sauravictor-manuel@example.net,Piura,BUSINESS,2022-10-07
+13,Osvaldo Solsona,vergaramaria-dolores@example.org,Chiclayo,PREMIUM,2022-10-04
+14,Salomé Benítez Solera,cuevasaranzazu@example.org,Piura,BUSINESS,2025-08-20
+15,Victoria Rico Ríos,glasa@example.net,Cusco,RETAIL,2022-09-10
+16,Ester Naranjo Narváez,godofredojurado@example.org,Piura,RETAIL,2021-07-15
+17,Maxi Corral-Toledo,tatiana35@example.org,Cusco,PREMIUM,2024-02-15
+18,Lucía Gonzalo-Díaz,aguardiola@example.com,Lima,BUSINESS,2026-03-11
+19,Maristela Lucena Acevedo,nvicens@example.net,Cusco,BUSINESS,2022-02-08
+20,Carina Menéndez Conesa,molinaartemio@example.net,Trujillo,BUSINESS,2026-03-02
+21,Lupe Berenguer Águila,doroteasegovia@example.net,Arequipa,BUSINESS,2023-11-01
+22,Samanta Company-Pallarès,carlotasalazar@example.com,Chiclayo,PREMIUM,2025-07-12
+23,Asunción Miralles Villa,ogoni@example.org,Trujillo,RETAIL,2024-03-08
+24,Edu Francisco López,roxanaaroca@example.com,Chiclayo,BUSINESS,2024-09-02
+25,Zaida Lupe Valera Suárez,respada@example.com,Lima,PREMIUM,2022-07-13
+26,Carmen Lopez Peñalver,ecastilla@example.net,Piura,BUSINESS,2022-06-28
+27,Pablo Vicente Luján,lpuente@example.com,Piura,PREMIUM,2021-11-17
+28,Máximo de Casado,rebolloruperto@example.com,Lima,BUSINESS,2023-05-09
+29,Prudencio Pelayo Ortiz,nuria55@example.org,Chiclayo,RETAIL,2025-07-09
+30,Jose Mendoza Figueroa,vdiez@example.org,Trujillo,PREMIUM,2021-07-17
+31,Flavia Aguado León,qchacon@example.net,Arequipa,BUSINESS,2021-07-11
+32,Marcia Tenorio-Bello,vito44@example.com,Cusco,BUSINESS,2023-08-21
+33,Lorenza Polo,fsanabria@example.com,Trujillo,PREMIUM,2024-08-13
+34,Azucena Hoyos,iker92@example.net,Cusco,BUSINESS,2022-02-22
+35,Herberto Martinez-Fernandez,luciano75@example.net,Chiclayo,RETAIL,2021-06-02
+36,Aroa Vallés Garriga,vilaltaamador@example.com,Lima,BUSINESS,2022-07-26
+37,Vasco Iglesia Martin,rierafidel@example.net,Chiclayo,PREMIUM,2022-01-29
+38,Ramona Santamaria-Lucas,samantacarmona@example.com,Piura,BUSINESS,2025-06-02
+39,Poncio Bilbao-Andrade,abigail08@example.net,Cusco,RETAIL,2022-03-28
+40,Jacinta Ferrán Daza,hgarriga@example.com,Piura,PREMIUM,2023-12-27
+41,Elisabet de Baeza,tiburcio17@example.net,Cusco,BUSINESS,2025-10-13
+42,Pepito Bárcena Burgos,elodiaalegria@example.net,Lima,RETAIL,2021-09-19
+43,Ágata de Sevillano,cuadradoconcepcion@example.org,Piura,RETAIL,2024-07-09
+44,Cleto Fiol Tudela,marcelo49@example.com,Chiclayo,RETAIL,2022-12-21
+45,Lupe Arnal Martorell,nbernal@example.net,Trujillo,RETAIL,2022-08-15
+46,Virgilio Oliver,rafaelapujadas@example.com,Arequipa,PREMIUM,2023-08-15
+47,Angelina Arco Aramburu,alcantarajuliana@example.net,Lima,BUSINESS,2023-07-03
+48,Morena Aparicio Luque,luchoiborra@example.org,Trujillo,PREMIUM,2021-12-06
+49,Adora Menendez Bernat,rbermudez@example.net,Trujillo,RETAIL,2021-07-21
+50,Julio Sarabia Carballo,gomezolivia@example.net,Arequipa,BUSINESS,2023-06-19
+51,Rufina Pastor Gaya,wcamara@example.net,Arequipa,PREMIUM,2026-03-21
+52,Joaquín Plácido Pelayo Suarez,manuel24@example.com,Piura,PREMIUM,2024-11-26
+53,Nilo Paredes Manzanares,talaveramireia@example.com,Lima,PREMIUM,2022-04-01
+54,Reyes Sola-Zabala,querojose-francisco@example.net,Piura,BUSINESS,2023-06-27
+55,Roberta Vilanova Baró,jcampo@example.org,Lima,PREMIUM,2021-12-27
+56,Anabel del Vila,cerveralourdes@example.com,Lima,BUSINESS,2024-12-28
+57,Jose Cifuentes,sevefrutos@example.net,Trujillo,BUSINESS,2024-01-19
+58,Trinidad Padilla-Gómez,haydeebarral@example.net,Chiclayo,RETAIL,2024-03-02
+59,Modesto Cosme Arranz Anglada,torrecillaveronica@example.org,Lima,PREMIUM,2023-04-20
+60,Melchor Hoz Bonilla,gema16@example.net,Cusco,BUSINESS,2022-12-09
+61,Candelario Cal Toledo,chaveselpidio@example.net,Chiclayo,RETAIL,2022-05-24
+62,Marcial Sarmiento Alfonso,yustejose-angel@example.org,Arequipa,PREMIUM,2023-10-21
+63,María Carmen Zamora Solera,alex11@example.com,Cusco,BUSINESS,2023-03-12
+64,Xavier Gisbert Gisbert,solpalomino@example.com,Arequipa,PREMIUM,2021-07-02
+65,Encarnación Quintero-Bolaños,toribiosalvador@example.org,Lima,PREMIUM,2021-07-13
+66,Julie Torres Piñeiro,wbarrio@example.org,Cusco,BUSINESS,2024-11-02
+67,Sancho de Vara,elodia40@example.org,Piura,PREMIUM,2025-04-05
+68,Cecilio Ricart-Márquez,danipons@example.org,Chiclayo,BUSINESS,2023-09-16
+69,Amando Valencia Vélez,ainoabarcelo@example.com,Trujillo,RETAIL,2025-04-06
+70,Régulo del Batalla,usantos@example.net,Chiclayo,PREMIUM,2024-11-06
+71,Faustino Rojas,emacias@example.org,Arequipa,RETAIL,2022-11-24
+72,Desiderio Caparrós Morillo,jaimebarral@example.org,Trujillo,RETAIL,2024-03-06
+73,Encarnita Coello Prado,sebastianvicente@example.com,Trujillo,RETAIL,2021-08-22
+74,Ángela Montes Castell,lfuster@example.net,Cusco,BUSINESS,2025-12-11
+75,Melchor Perez Valcárcel,yandres@example.com,Arequipa,RETAIL,2024-05-01
+76,Leandra Villa,dafne85@example.com,Cusco,RETAIL,2021-07-20
+77,Julieta Camps Velázquez,lucho70@example.org,Cusco,PREMIUM,2025-01-29
+78,Alberto Manu Hernandez Diaz,hectorjover@example.net,Trujillo,PREMIUM,2022-11-16
+79,Arturo Valverde Castelló,dionisiopavon@example.net,Arequipa,PREMIUM,2021-09-08
+80,Abraham Juan Carlos Alegria Arcos,timoteo20@example.net,Piura,PREMIUM,2024-02-25
+81,Esther Luna,vilanovajosefa@example.net,Piura,BUSINESS,2024-06-28
+82,Chema Carrión Angulo,jose-mariabermudez@example.net,Arequipa,RETAIL,2025-09-17
+83,Macaria Jiménez-Donaire,benita06@example.com,Trujillo,BUSINESS,2025-10-23
+84,Amílcar del Marti,vsoler@example.org,Chiclayo,BUSINESS,2023-07-01
+85,Venceslás Marin Salazar,aalvarez@example.org,Lima,PREMIUM,2025-04-26
+86,Eustaquio Salinas Armengol,kborrego@example.com,Arequipa,BUSINESS,2024-11-22
+87,Rafael Soria-Mercader,juarezdorita@example.com,Chiclayo,BUSINESS,2021-05-28
+88,Liliana Criado Vives,martineznico@example.org,Cusco,PREMIUM,2025-12-25
+89,Abril Benítez Vega,heliodoro01@example.com,Chiclayo,PREMIUM,2023-05-15
+90,María Manuela Galván Solana,nataliobermejo@example.com,Lima,RETAIL,2025-05-15
+91,Marcio Barrio Nebot,leyrealeman@example.org,Chiclayo,BUSINESS,2022-09-21
+92,Elvira de Alberdi,hildarosales@example.net,Cusco,PREMIUM,2022-05-19
+93,Abilio Lago Solé,munozester@example.net,Cusco,RETAIL,2023-04-19
+94,Anna Morata Fortuny,fjara@example.com,Trujillo,PREMIUM,2025-06-02
+95,Hipólito Hernando Bellido,abel28@example.net,Trujillo,PREMIUM,2023-11-02
+96,Angélica Alejandra Morales Ríos,patricio82@example.com,Trujillo,RETAIL,2022-10-11
+97,Chuy Lasa Oliva,ijauregui@example.com,Arequipa,PREMIUM,2023-11-05
+98,Samu Vidal Cantero,gertrudis53@example.net,Arequipa,RETAIL,2023-04-28
+99,María Del Carmen Castells Tudela,abelpelayo@example.net,Cusco,PREMIUM,2023-09-09
+100,Gregorio Puga-Fuentes,custodiatena@example.com,Lima,RETAIL,2022-02-13
